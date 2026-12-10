@@ -1,6 +1,6 @@
 # Hi, I'm gyh9457
 
-Full-stack & AI Application Engineer based in Xiamen, building observable, human-in-the-loop AI agent systems and modern web interfaces.
+Full-stack & AI Application Engineer, building observable, human-in-the-loop AI agent systems and modern web interfaces.
 
 [![Website](https://img.shields.io/badge/Website-gyhlab.cloud-111827?style=flat-square&logo=safari&logoColor=white)](https://gyhlab.cloud/)
 
